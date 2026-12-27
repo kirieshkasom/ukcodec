@@ -1,0 +1,6 @@
+name	tiers	parent	options	params
+hi_compactCaseMore8	8	compactCaseMore8	-Dpack=5 -Dpasses=25 -Dpseudo=12 -Dcase=1200 -Deos=true -Dpositions=false -Dcurve=0.35 -Dreselect=12 -DbyteRange=true -DfullPrecision=true	12 20 0.5 0.1 64 shortEndDeep:1
+hi_normalMore16	16	normalMore16	-Dpack=5 -Dpasses=25 -Dpseudo=12 -Dcase=500 -Deos=true -Dpositions=true -Dcurve=0.35 -Dreselect=12 -DbyteRange=true -DfullPrecision=true	12 20 0.5 0.1 110 shortEndDeep:1
+hi_wikipedia32More32	32	wikipedia32More32	-Dpack=5 -Dpasses=25 -Dpseudo=12 -Dcase=180 -Deos=true -Dpositions=true -Dcurve=0.35 -Dreselect=12 -DbyteRange=true -DfullPrecision=true	12 20 0.5 0.1 200 shortEndDeep:1 wikipediaEndDeep:0.01
+hi_longerMore64	64	longerMore64	-Dpack=5 -Dpasses=40 -Dpseudo=12 -Dcase=100 -Deos=true -Dpositions=true -Dcurve=0.35 -Dreselect=20 -DbyteRange=true -DfullPrecision=true	12 20 0.5 0.1 256 shortEndDeep:1
+hi_wikipedia128More128	128	wikipedia128More128	-Dpack=5 -Dpasses=25 -Dpseudo=12 -Dcase=50 -Deos=true -Dpositions=true -Dcurve=0.35 -Dreselect=12 -DbyteRange=true -DfullPrecision=true	12 20 0.5 0.1 384 shortEndDeep:1 wikipediaEndDeep:0.01

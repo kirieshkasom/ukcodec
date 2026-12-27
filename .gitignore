@@ -1,0 +1,12 @@
+/build/
+/out/
+/datasets
+/run/
+/results/
+/work/
+/ukcodec.jar
+__pycache__/
+.idea/
+*.iml
+.vscode/
+.DS_Store

@@ -1,0 +1,157 @@
+name	tiers	parent	options	params
+baseline	64	third	-DlegacyFinish=true	5 20 .5 1 64 short:1
+second	64		-DlegacyFinish=true	2 20 .5 1 64 short:1
+third	64	second	-DlegacyFinish=true	3 20 .5 1 64 short:1
+long	64	baseline	-DlegacyFinish=true	9 20 .5 1 64 short:1
+all	64	long	-DlegacyFinish=true	9 20 .5 1 64 train:1
+double	64	long	-DlegacyFinish=true	9 20 .5 1 64 train:1 short:1
+boost	64	long	-DlegacyFinish=true	9 20 .5 1 64 train:1 short:5
+strong	64	long	-DlegacyFinish=true	9 20 .5 1 64 train:1 short:20
+news	64	long	-DlegacyFinish=true	9 20 .5 1 64 short:1 news:0.05
+fiction	64	long	-DlegacyFinish=true	9 20 .5 1 64 short:1 fiction:0.05
+court	64	long	-DlegacyFinish=true	9 20 .5 1 64 short:1 court:0.05
+wiki	64	long	-DlegacyFinish=true	9 20 .5 1 64 short:1 wikipedia:0.05
+newsfull	64	long	-DlegacyFinish=true	9 20 .5 1 64 short:1 news:1
+fictionfull	64	long	-DlegacyFinish=true	9 20 .5 1 64 short:1 fiction:1
+courtfull	64	long	-DlegacyFinish=true	9 20 .5 1 64 short:1 court:1
+wikifull	64	long	-DlegacyFinish=true	9 20 .5 1 64 short:1 wikipedia:1
+prior1	64	long	-DlegacyFinish=true	9 1 .5 1 64 short:1
+prior80	64	long	-DlegacyFinish=true	9 80 .5 1 64 short:1
+prior5	64	long	-DlegacyFinish=true	9 5 .5 1 64 short:1
+prior200	64	long	-DlegacyFinish=true	9 200 .5 1 64 short:1
+fine	64	long	-DlegacyFinish=true	9 20 .25 1 64 short:1
+medium	64	long	-DlegacyFinish=true	9 20 .4 1 64 short:1
+coarse	64	long	-DlegacyFinish=true	9 20 .7 1 64 short:1
+rough	64	long	-DlegacyFinish=true	9 20 1 1 64 short:1
+cheap	64	long	-DlegacyFinish=true	9 20 .5 .45 64 short:1
+expensive	64	long	-DlegacyFinish=true	9 20 .5 2 64 short:1
+moreextra	64	long	-DlegacyFinish=true	9 20 .5 1 256 short:1
+noextra	64	long	-DlegacyFinish=true	9 20 .5 1 0 short:1
+combo	64	long	-DlegacyFinish=true	9 20 .75 .55 256 short:1
+comboNews	64	combo	-DlegacyFinish=true	9 20 .75 .55 256 short:1 news:0.05
+tinyNews	64	combo	-DlegacyFinish=true	9 20 .75 .55 256 short:1 news:0.01
+extraNews	64	combo	-DlegacyFinish=true	9 20 .75 .55 256 short:1 news:0.15
+newsSocial	64	combo	-DlegacyFinish=true	9 20 .75 .55 256 short:1 news:0.05 train:0.01
+comboExtra	64	combo	-DlegacyFinish=true	9 20 .75 .55 500 short:1
+comboCheap	64	combo	-DlegacyFinish=true	9 20 .75 .2 256 short:1
+comboRough	64	combo	-DlegacyFinish=true	9 20 .9 .55 256 short:1
+refine	64	combo	-Dpasses=3 -Dpseudo=5 -DlegacyFinish=true	9 20 .75 .55 256 short:1
+refineNews	64	comboNews	-Dpasses=3 -Dpseudo=5 -DlegacyFinish=true	9 20 .75 .55 256 short:1 news:0.05
+refineCheap	64	refine	-Dpasses=3 -Dpseudo=5 -DlegacyFinish=true	9 20 .75 .25 256 short:1
+refineFine	64	refine	-Dpasses=3 -Dpseudo=5 -DlegacyFinish=true	9 20 .5 .55 256 short:1
+pack1	64	refineCheap	-Dpack=1 -Dpasses=3 -Dpseudo=5 -DlegacyFinish=true	9 20 .75 .25 256 short:1
+pack1news	64	pack1	-Dpack=1 -Dpasses=3 -Dpseudo=5 -DlegacyFinish=true	9 20 .75 .25 256 short:1 news:0.05
+pack1fine	64	pack1	-Dpack=1 -Dpasses=3 -Dpseudo=5 -DlegacyFinish=true	9 20 .6 .25 256 short:1
+pack1rough	64	pack1	-Dpack=1 -Dpasses=3 -Dpseudo=5 -DlegacyFinish=true	9 20 .9 .25 256 short:1
+pack2	64	pack1	-Dpack=2 -Dpasses=3 -Dpseudo=5 -DlegacyFinish=true	9 20 .75 .25 256 short:1
+pack2news	64	pack2	-Dpack=2 -Dpasses=3 -Dpseudo=5 -DlegacyFinish=true	9 20 .75 .25 256 short:1 news:0.05
+pack2fine	64	pack2	-Dpack=2 -Dpasses=3 -Dpseudo=5 -DlegacyFinish=true	9 20 .6 .25 256 short:1
+pack2rough	64	pack2	-Dpack=2 -Dpasses=3 -Dpseudo=5 -DlegacyFinish=true	9 20 .9 .25 256 short:1
+p1	64	pack2	-Dpack=2 -Dpasses=5 -Dpseudo=1 -DlegacyFinish=true	9 20 .75 .25 256 short:1
+p1little	64	p1	-Dpack=2 -Dpasses=5 -Dpseudo=1 -DlegacyFinish=true	9 20 .75 .1 256 short:1
+p1large	64	p1	-Dpack=2 -Dpasses=5 -Dpseudo=1 -DlegacyFinish=true	9 20 .75 .7 256 short:1
+p1tinyNews	64	p1	-Dpack=2 -Dpasses=5 -Dpseudo=1 -DlegacyFinish=true	9 20 .75 .25 256 short:1 news:0.01
+p15	64	p1	-Dpack=2 -Dpasses=5 -Dpseudo=15 -DlegacyFinish=true	9 20 .75 .25 256 short:1
+p15little	64	p15	-Dpack=2 -Dpasses=5 -Dpseudo=15 -DlegacyFinish=true	9 20 .75 .1 256 short:1
+p15large	64	p15	-Dpack=2 -Dpasses=5 -Dpseudo=15 -DlegacyFinish=true	9 20 .75 .7 256 short:1
+p15tinyNews	64	p15	-Dpack=2 -Dpasses=5 -Dpseudo=15 -DlegacyFinish=true	9 20 .75 .25 256 short:1 news:0.01
+twoPass	64	p15	-Dpack=2 -Dpasses=5 -Dpseudo=15 -DlegacyFinish=true	9 20 .75 .25 256 short:1
+case100	64	twoPass	-Dpack=2 -Dpasses=5 -Dpseudo=15 -Dcase=100 -DlegacyFinish=true	9 20 .75 .25 256 short:1
+case300	64	twoPass	-Dpack=2 -Dpasses=5 -Dpseudo=15 -Dcase=300 -DlegacyFinish=true	9 20 .75 .25 256 short:1
+case1000	64	twoPass	-Dpack=2 -Dpasses=5 -Dpseudo=15 -Dcase=1000 -DlegacyFinish=true	9 20 .75 .25 256 short:1
+case50	64	twoPass	-Dpack=2 -Dpasses=5 -Dpseudo=15 -Dcase=50 -DlegacyFinish=true	9 20 .75 .25 256 short:1
+case200	64	twoPass	-Dpack=2 -Dpasses=5 -Dpseudo=15 -Dcase=200 -DlegacyFinish=true	9 20 .75 .25 256 short:1
+case500	64	twoPass	-Dpack=2 -Dpasses=5 -Dpseudo=15 -Dcase=500 -DlegacyFinish=true	9 20 .75 .25 256 short:1
+case2000	64	twoPass	-Dpack=2 -Dpasses=5 -Dpseudo=15 -Dcase=2000 -DlegacyFinish=true	9 20 .75 .25 256 short:1
+end	64	case100	-Dpack=2 -Dpasses=5 -Dpseudo=15 -Dcase=100 -Deos=true -DlegacyFinish=true	9 20 .75 .25 256 shortEnd:1
+finish	64	end	-Dpack=2 -Dpasses=5 -Dpseudo=15 -Dcase=100 -Deos=true	9 20 .75 .25 256 shortEnd:1
+endNews	64	end	-Dpack=2 -Dpasses=5 -Dpseudo=15 -Dcase=100 -Deos=true -DlegacyFinish=true	9 20 .75 .25 256 shortEnd:1 newsEnd:0.01
+endStrong	64	end	-Dpack=2 -Dpasses=5 -Dpseudo=15 -Dcase=100 -Deos=true -DlegacyFinish=true	9 20 .75 .25 256 shortEnd:1 newsEnd:0.05
+endLong	64	end	-Dpack=2 -Dpasses=5 -Dpseudo=15 -Dcase=100 -Deos=true -DlegacyFinish=true	9 20 .75 .25 256 shortEnd:1 trainEnd:0.01
+deep	64	finish	-Dpack=2 -Dpasses=5 -Dpseudo=15 -Dcase=100 -Deos=true	15 20 .75 .25 256 shortEndDeep:1
+order12	64	finish	-Dpack=2 -Dpasses=5 -Dpseudo=15 -Dcase=100 -Deos=true	12 20 .75 .25 256 shortEndDeep:1
+order7	64	finish	-Dpack=2 -Dpasses=5 -Dpseudo=15 -Dcase=100 -Deos=true	7 20 .75 .25 256 shortEnd:1
+order6	64	finish	-Dpack=2 -Dpasses=5 -Dpseudo=15 -Dcase=100 -Deos=true	6 20 .75 .25 256 shortEnd:1
+position	64	finish	-Dpack=2 -Dpasses=5 -Dpseudo=15 -Dcase=100 -Deos=true -Dpositions=true	9 20 .75 .25 256 shortEnd:1
+positionNews	64	position	-Dpack=2 -Dpasses=5 -Dpseudo=15 -Dcase=100 -Deos=true -Dpositions=true	9 20 .75 .25 256 shortEnd:1 newsEnd:0.01
+position6	64	order6	-Dpack=2 -Dpasses=5 -Dpseudo=15 -Dcase=100 -Deos=true -Dpositions=true	6 20 .75 .25 256 shortEnd:1
+position12	64	order12	-Dpack=2 -Dpasses=5 -Dpseudo=15 -Dcase=100 -Deos=true -Dpositions=true	12 20 .75 .25 256 shortEndDeep:1
+rank	64	position12	-Dpack=3 -Dpasses=5 -Dpseudo=15 -Dcase=100 -Deos=true -Dpositions=true	12 20 .75 .25 256 shortEndDeep:1
+rankNews	64	rank	-Dpack=3 -Dpasses=5 -Dpseudo=15 -Dcase=100 -Deos=true -Dpositions=true	12 20 .75 .25 256 shortEndDeep:1 newsEnd:0.01
+rankFine	64	rank	-Dpack=3 -Dpasses=5 -Dpseudo=15 -Dcase=100 -Deos=true -Dpositions=true	12 20 .6 .25 256 shortEndDeep:1
+rankFew	64	rank	-Dpack=3 -Dpasses=5 -Dpseudo=15 -Dcase=100 -Deos=true -Dpositions=true	12 20 .75 .5 256 shortEndDeep:1
+odds	64	rank	-Dpack=4 -Dpasses=5 -Dpseudo=15 -Dcase=100 -Deos=true -Dpositions=true	12 20 .75 .25 256 shortEndDeep:1
+oddsNews	64	odds	-Dpack=4 -Dpasses=5 -Dpseudo=15 -Dcase=100 -Deos=true -Dpositions=true	12 20 .75 .25 256 shortEndDeep:1 newsEnd:0.01
+oddsFine	64	odds	-Dpack=4 -Dpasses=5 -Dpseudo=15 -Dcase=100 -Deos=true -Dpositions=true	12 20 .6 .25 256 shortEndDeep:1
+oddsFew	64	odds	-Dpack=4 -Dpasses=5 -Dpseudo=15 -Dcase=100 -Deos=true -Dpositions=true	12 20 .75 .5 256 shortEndDeep:1
+reselect	64	odds	-Dpack=4 -Dpasses=5 -Dpseudo=15 -Dcase=100 -Deos=true -Dpositions=true -Dreselect=1	12 20 .75 .25 256 shortEndDeep:1
+reselectNews	64	reselect	-Dpack=4 -Dpasses=5 -Dpseudo=15 -Dcase=100 -Deos=true -Dpositions=true -Dreselect=1	12 20 .75 .25 256 shortEndDeep:1 newsEnd:0.01
+reselectFine	64	reselect	-Dpack=4 -Dpasses=5 -Dpseudo=15 -Dcase=100 -Deos=true -Dpositions=true -Dreselect=1	12 20 .6 .25 256 shortEndDeep:1
+reselectMore	64	reselect	-Dpack=4 -Dpasses=5 -Dpseudo=15 -Dcase=100 -Deos=true -Dpositions=true -Dreselect=1	12 20 .75 .1 256 shortEndDeep:1
+curve40	64	curve50	-Dpack=5 -Dpasses=5 -Dpseudo=15 -Dcase=100 -Deos=true -Dpositions=true -Dcurve=0.35	12 20 .4 .25 256 shortEndDeep:1
+curve45	64	curve50	-Dpack=5 -Dpasses=5 -Dpseudo=15 -Dcase=100 -Deos=true -Dpositions=true -Dcurve=0.35	12 20 .45 .25 256 shortEndDeep:1
+curve50	64	odds	-Dpack=5 -Dpasses=5 -Dpseudo=15 -Dcase=100 -Deos=true -Dpositions=true -Dcurve=0.35	12 20 .5 .25 256 shortEndDeep:1
+curve55	64	curve50	-Dpack=5 -Dpasses=5 -Dpseudo=15 -Dcase=100 -Deos=true -Dpositions=true -Dcurve=0.35	12 20 .55 .25 256 shortEndDeep:1
+balanced	8,16,32,64,128	reselectMore	-Dpack=5 -Dpasses=5 -Dpseudo=15 -Dcase=100 -Deos=true -Dpositions=true -Dcurve=0.35 -Dreselect=1	12 20 0.5 0.1 256 shortEndDeep:1
+small	8,16,32	balanced	-Dpack=5 -Dpasses=5 -Dpseudo=15 -Dcase=0 -Deos=true -Dpositions=false -Dcurve=0.35 -Dreselect=1	12 20 0.5 0.1 48 shortEndDeep:1
+middle	8,16,32,64	balanced	-Dpack=5 -Dpasses=5 -Dpseudo=15 -Dcase=500 -Deos=true -Dpositions=true -Dcurve=0.35 -Dreselect=1	12 20 0.5 0.1 110 shortEndDeep:1
+full	32,64,128	balanced	-Dpack=5 -Dpasses=5 -Dpseudo=15 -Dcase=50 -Deos=true -Dpositions=true -Dcurve=0.35 -Dreselect=1	12 20 0.5 0.1 384 shortEndDeep:1
+three	16,64,128	balanced	-Dpack=5 -Dpasses=5 -Dpseudo=15 -Dcase=100 -Deos=true -Dpositions=true -Dcurve=0.35 -Dreselect=3	12 20 0.5 0.1 256 shortEndDeep:1
+patient	64	balanced	-Dpack=5 -Dpasses=10 -Dpseudo=15 -Dcase=100 -Deos=true -Dpositions=true -Dcurve=0.35 -Dreselect=4	12 20 0.5 0.1 256 shortEndDeep:1
+uniform	8,16,32,64,128	balanced	-Dpack=5 -Dpasses=5 -Dpseudo=15 -Dcase=100 -Deos=true -Dpositions=true -Dcurve=0 -Dreselect=1	12 20 0.75 0.1 256 shortEndDeep:1
+higher	64	balanced	-Dpack=5 -Dpasses=5 -Dpseudo=40 -Dcase=100 -Deos=true -Dpositions=true -Dcurve=0.35 -Dreselect=1	12 20 0.5 0.1 256 shortEndDeep:1
+lower	64	balanced	-Dpack=5 -Dpasses=5 -Dpseudo=5 -Dcase=100 -Deos=true -Dpositions=true -Dcurve=0.35 -Dreselect=1	12 20 0.5 0.1 256 shortEndDeep:1
+sparse	64	balanced	-Dpack=5 -Dpasses=5 -Dpseudo=15 -Dcase=100 -Deos=true -Dpositions=true -Dcurve=0.35 -Dreselect=1	12 20 0.5 0.01 256 shortEndDeep:1
+dense	64	balanced	-Dpack=5 -Dpasses=5 -Dpseudo=15 -Dcase=100 -Deos=true -Dpositions=true -Dcurve=0.35 -Dreselect=1	12 20 0.5 0.4 256 shortEndDeep:1
+compact	8,16	small	-Dpack=5 -Dpasses=9 -Dpseudo=12 -Dcase=0 -Deos=true -Dpositions=false -Dcurve=0.35 -Dreselect=4 -DbyteRange=true	12 20 0.5 0.1 60 shortEndDeep:1
+compactNum	8,16	compact	-Dpack=5 -Dpasses=9 -Dpseudo=12 -Dcase=0 -Deos=true -Dpositions=true -Dcurve=0.35 -Dreselect=4 -DbyteRange=true	12 20 0.5 0.1 60 shortEndDeep:1
+slim	8,16	compact	-Dpack=5 -Dpasses=9 -Dpseudo=12 -Dcase=0 -Deos=true -Dpositions=false -Dcurve=0.35 -Dreselect=4 -DbyteRange=true	12 20 0.5 0.1 25 shortEndDeep:1
+compactCase	8,16	compact	-Dpack=5 -Dpasses=9 -Dpseudo=12 -Dcase=1200 -Deos=true -Dpositions=false -Dcurve=0.35 -Dreselect=4 -DbyteRange=true	12 20 0.5 0.1 64 shortEndDeep:1
+normal	16,32	middle	-Dpack=5 -Dpasses=9 -Dpseudo=12 -Dcase=500 -Deos=true -Dpositions=true -Dcurve=0.35 -Dreselect=4 -DbyteRange=true	12 20 0.5 0.1 110 shortEndDeep:1
+moderate	16,32	normal	-Dpack=5 -Dpasses=9 -Dpseudo=12 -Dcase=300 -Deos=true -Dpositions=true -Dcurve=0.35 -Dreselect=4 -DbyteRange=true	12 20 0.5 0.1 160 shortEndDeep:1
+roomy	32,64	balanced	-Dpack=5 -Dpasses=9 -Dpseudo=12 -Dcase=180 -Deos=true -Dpositions=true -Dcurve=0.35 -Dreselect=4 -DbyteRange=true	12 20 0.5 0.1 200 shortEndDeep:1
+big	64,128	balanced	-Dpack=5 -Dpasses=9 -Dpseudo=12 -Dcase=100 -Deos=true -Dpositions=true -Dcurve=0.35 -Dreselect=4 -DbyteRange=true	12 20 0.5 0.1 256 shortEndDeep:1
+biggest	64,128	full	-Dpack=5 -Dpasses=9 -Dpseudo=12 -Dcase=50 -Deos=true -Dpositions=true -Dcurve=0.35 -Dreselect=4 -DbyteRange=true	12 20 0.5 0.1 384 shortEndDeep:1
+tinyPrior	64	big	-Dpack=5 -Dpasses=9 -Dpseudo=3 -Dcase=100 -Deos=true -Dpositions=true -Dcurve=0.35 -Dreselect=4 -DbyteRange=true	12 20 0.5 0.1 256 shortEndDeep:1
+settle	64	big	-Dpack=5 -Dpasses=16 -Dpseudo=12 -Dcase=100 -Deos=true -Dpositions=true -Dcurve=0.35 -Dreselect=6 -DbyteRange=true	12 20 0.5 0.1 256 shortEndDeep:1
+light	64	big	-Dpack=5 -Dpasses=9 -Dpseudo=12 -Dcase=100 -Deos=true -Dpositions=true -Dcurve=0.35 -Dreselect=4 -DbyteRange=true	12 20 0.5 0.02 256 shortEndDeep:1
+sharp	64	big	-Dpack=5 -Dpasses=9 -Dpseudo=12 -Dcase=100 -Deos=true -Dpositions=true -Dcurve=0.35 -Dreselect=4 -DbyteRange=true	12 20 0.42 0.1 256 shortEndDeep:1
+blunt	64	big	-Dpack=5 -Dpasses=9 -Dpseudo=12 -Dcase=100 -Deos=true -Dpositions=true -Dcurve=0.35 -Dreselect=4 -DbyteRange=true	12 20 0.6 0.1 256 shortEndDeep:1
+news8	8	compactCase	-Dpack=5 -Dpasses=9 -Dpseudo=12 -Dcase=1200 -Deos=true -Dpositions=false -Dcurve=0.35 -Dreselect=4 -DbyteRange=true	12 20 0.5 0.1 64 shortEndDeep:1 newsEndDeep:0.01
+fiction8	8	compactCase	-Dpack=5 -Dpasses=9 -Dpseudo=12 -Dcase=1200 -Deos=true -Dpositions=false -Dcurve=0.35 -Dreselect=4 -DbyteRange=true	12 20 0.5 0.1 64 shortEndDeep:1 fictionEndDeep:0.01
+wikipedia8	8	compactCase	-Dpack=5 -Dpasses=9 -Dpseudo=12 -Dcase=1200 -Deos=true -Dpositions=false -Dcurve=0.35 -Dreselect=4 -DbyteRange=true	12 20 0.5 0.1 64 shortEndDeep:1 wikipediaEndDeep:0.01
+court8	8	compactCase	-Dpack=5 -Dpasses=9 -Dpseudo=12 -Dcase=1200 -Deos=true -Dpositions=false -Dcurve=0.35 -Dreselect=4 -DbyteRange=true	12 20 0.5 0.1 64 shortEndDeep:1 courtEndDeep:0.01
+news16	16	normal	-Dpack=5 -Dpasses=9 -Dpseudo=12 -Dcase=500 -Deos=true -Dpositions=true -Dcurve=0.35 -Dreselect=4 -DbyteRange=true	12 20 0.5 0.1 110 shortEndDeep:1 newsEndDeep:0.01
+fiction16	16	normal	-Dpack=5 -Dpasses=9 -Dpseudo=12 -Dcase=500 -Deos=true -Dpositions=true -Dcurve=0.35 -Dreselect=4 -DbyteRange=true	12 20 0.5 0.1 110 shortEndDeep:1 fictionEndDeep:0.01
+wikipedia16	16	normal	-Dpack=5 -Dpasses=9 -Dpseudo=12 -Dcase=500 -Deos=true -Dpositions=true -Dcurve=0.35 -Dreselect=4 -DbyteRange=true	12 20 0.5 0.1 110 shortEndDeep:1 wikipediaEndDeep:0.01
+court16	16	normal	-Dpack=5 -Dpasses=9 -Dpseudo=12 -Dcase=500 -Deos=true -Dpositions=true -Dcurve=0.35 -Dreselect=4 -DbyteRange=true	12 20 0.5 0.1 110 shortEndDeep:1 courtEndDeep:0.01
+news32	32	roomy	-Dpack=5 -Dpasses=9 -Dpseudo=12 -Dcase=180 -Deos=true -Dpositions=true -Dcurve=0.35 -Dreselect=4 -DbyteRange=true	12 20 0.5 0.1 200 shortEndDeep:1 newsEndDeep:0.01
+fiction32	32	roomy	-Dpack=5 -Dpasses=9 -Dpseudo=12 -Dcase=180 -Deos=true -Dpositions=true -Dcurve=0.35 -Dreselect=4 -DbyteRange=true	12 20 0.5 0.1 200 shortEndDeep:1 fictionEndDeep:0.01
+wikipedia32	32	roomy	-Dpack=5 -Dpasses=9 -Dpseudo=12 -Dcase=180 -Deos=true -Dpositions=true -Dcurve=0.35 -Dreselect=4 -DbyteRange=true	12 20 0.5 0.1 200 shortEndDeep:1 wikipediaEndDeep:0.01
+court32	32	roomy	-Dpack=5 -Dpasses=9 -Dpseudo=12 -Dcase=180 -Deos=true -Dpositions=true -Dcurve=0.35 -Dreselect=4 -DbyteRange=true	12 20 0.5 0.1 200 shortEndDeep:1 courtEndDeep:0.01
+news64	64	settle	-Dpack=5 -Dpasses=16 -Dpseudo=12 -Dcase=100 -Deos=true -Dpositions=true -Dcurve=0.35 -Dreselect=6 -DbyteRange=true	12 20 0.5 0.1 256 shortEndDeep:1 newsEndDeep:0.01
+fiction64	64	settle	-Dpack=5 -Dpasses=16 -Dpseudo=12 -Dcase=100 -Deos=true -Dpositions=true -Dcurve=0.35 -Dreselect=6 -DbyteRange=true	12 20 0.5 0.1 256 shortEndDeep:1 fictionEndDeep:0.01
+wikipedia64	64	settle	-Dpack=5 -Dpasses=16 -Dpseudo=12 -Dcase=100 -Deos=true -Dpositions=true -Dcurve=0.35 -Dreselect=6 -DbyteRange=true	12 20 0.5 0.1 256 shortEndDeep:1 wikipediaEndDeep:0.01
+court64	64	settle	-Dpack=5 -Dpasses=16 -Dpseudo=12 -Dcase=100 -Deos=true -Dpositions=true -Dcurve=0.35 -Dreselect=6 -DbyteRange=true	12 20 0.5 0.1 256 shortEndDeep:1 courtEndDeep:0.01
+longer	64	settle	-Dpack=5 -Dpasses=25 -Dpseudo=12 -Dcase=100 -Deos=true -Dpositions=true -Dcurve=0.35 -Dreselect=12 -DbyteRange=true	12 20 0.5 0.1 256 shortEndDeep:1
+fixedSet	64	settle	-Dpack=5 -Dpasses=25 -Dpseudo=12 -Dcase=100 -Deos=true -Dpositions=true -Dcurve=0.35 -Dreselect=6 -DbyteRange=true	12 20 0.5 0.1 256 shortEndDeep:1
+noCurve	64	settle	-Dpack=5 -Dpasses=16 -Dpseudo=12 -Dcase=100 -Deos=true -Dpositions=true -Dcurve=0 -Dreselect=6 -DbyteRange=true	12 20 0.5 0.1 256 shortEndDeep:1
+news128	128	biggest	-Dpack=5 -Dpasses=9 -Dpseudo=12 -Dcase=50 -Deos=true -Dpositions=true -Dcurve=0.35 -Dreselect=4 -DbyteRange=true	12 20 0.5 0.1 384 shortEndDeep:1 newsEndDeep:0.01
+fiction128	128	biggest	-Dpack=5 -Dpasses=9 -Dpseudo=12 -Dcase=50 -Deos=true -Dpositions=true -Dcurve=0.35 -Dreselect=4 -DbyteRange=true	12 20 0.5 0.1 384 shortEndDeep:1 fictionEndDeep:0.01
+wikipedia128	128	biggest	-Dpack=5 -Dpasses=9 -Dpseudo=12 -Dcase=50 -Deos=true -Dpositions=true -Dcurve=0.35 -Dreselect=4 -DbyteRange=true	12 20 0.5 0.1 384 shortEndDeep:1 wikipediaEndDeep:0.01
+court128	128	biggest	-Dpack=5 -Dpasses=9 -Dpseudo=12 -Dcase=50 -Deos=true -Dpositions=true -Dcurve=0.35 -Dreselect=4 -DbyteRange=true	12 20 0.5 0.1 384 shortEndDeep:1 courtEndDeep:0.01
+compactCaseMore8	8	compactCase	-Dpack=5 -Dpasses=25 -Dpseudo=12 -Dcase=1200 -Deos=true -Dpositions=false -Dcurve=0.35 -Dreselect=12 -DbyteRange=true	12 20 0.5 0.1 64 shortEndDeep:1
+court8More8	8	court8	-Dpack=5 -Dpasses=25 -Dpseudo=12 -Dcase=1200 -Deos=true -Dpositions=false -Dcurve=0.35 -Dreselect=12 -DbyteRange=true	12 20 0.5 0.1 64 shortEndDeep:1 courtEndDeep:0.01
+normalMore16	16	normal	-Dpack=5 -Dpasses=25 -Dpseudo=12 -Dcase=500 -Deos=true -Dpositions=true -Dcurve=0.35 -Dreselect=12 -DbyteRange=true	12 20 0.5 0.1 110 shortEndDeep:1
+compactCaseMore16	16	compactCase	-Dpack=5 -Dpasses=25 -Dpseudo=12 -Dcase=1200 -Deos=true -Dpositions=false -Dcurve=0.35 -Dreselect=12 -DbyteRange=true	12 20 0.5 0.1 64 shortEndDeep:1
+roomyMore32	32	roomy	-Dpack=5 -Dpasses=25 -Dpseudo=12 -Dcase=180 -Deos=true -Dpositions=true -Dcurve=0.35 -Dreselect=12 -DbyteRange=true	12 20 0.5 0.1 200 shortEndDeep:1
+wikipedia32More32	32	wikipedia32	-Dpack=5 -Dpasses=25 -Dpseudo=12 -Dcase=180 -Deos=true -Dpositions=true -Dcurve=0.35 -Dreselect=12 -DbyteRange=true	12 20 0.5 0.1 200 shortEndDeep:1 wikipediaEndDeep:0.01
+longerMore64	64	longer	-Dpack=5 -Dpasses=40 -Dpseudo=12 -Dcase=100 -Deos=true -Dpositions=true -Dcurve=0.35 -Dreselect=20 -DbyteRange=true	12 20 0.5 0.1 256 shortEndDeep:1
+news64More64	64	news64	-Dpack=5 -Dpasses=25 -Dpseudo=12 -Dcase=100 -Deos=true -Dpositions=true -Dcurve=0.35 -Dreselect=12 -DbyteRange=true	12 20 0.5 0.1 256 shortEndDeep:1 newsEndDeep:0.01
+wikipedia64More64	64	wikipedia64	-Dpack=5 -Dpasses=25 -Dpseudo=12 -Dcase=100 -Deos=true -Dpositions=true -Dcurve=0.35 -Dreselect=12 -DbyteRange=true	12 20 0.5 0.1 256 shortEndDeep:1 wikipediaEndDeep:0.01
+biggestMore128	128	biggest	-Dpack=5 -Dpasses=25 -Dpseudo=12 -Dcase=50 -Deos=true -Dpositions=true -Dcurve=0.35 -Dreselect=12 -DbyteRange=true	12 20 0.5 0.1 384 shortEndDeep:1
+news128More128	128	news128	-Dpack=5 -Dpasses=25 -Dpseudo=12 -Dcase=50 -Deos=true -Dpositions=true -Dcurve=0.35 -Dreselect=12 -DbyteRange=true	12 20 0.5 0.1 384 shortEndDeep:1 newsEndDeep:0.01
+wikipedia128More128	128	wikipedia128	-Dpack=5 -Dpasses=25 -Dpseudo=12 -Dcase=50 -Deos=true -Dpositions=true -Dcurve=0.35 -Dreselect=12 -DbyteRange=true	12 20 0.5 0.1 384 shortEndDeep:1 wikipediaEndDeep:0.01
+border	64	longer	-Dpack=5 -Dpasses=25 -Dpseudo=12 -Dcase=100 -Deos=true -Dpositions=true -Dcurve=0.35 -Dreselect=12 -DbyteRange=true	12 20 0.5 0.05 256 shortEndDeep:1
+priorLow	64	longer	-Dpack=5 -Dpasses=25 -Dpseudo=6 -Dcase=100 -Deos=true -Dpositions=true -Dcurve=0.35 -Dreselect=12 -DbyteRange=true	12 20 0.5 0.1 256 shortEndDeep:1
+casePlus	64	longer	-Dpack=5 -Dpasses=25 -Dpseudo=12 -Dcase=75 -Deos=true -Dpositions=true -Dcurve=0.35 -Dreselect=12 -DbyteRange=true	12 20 0.5 0.1 320 shortEndDeep:1
